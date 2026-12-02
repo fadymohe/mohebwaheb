@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- تحديد ترميز الحروف وإعدادات العرض المتجاوب لمختلف الشاشات -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محب وهيب فهيم</title>
+    
+    <!-- استدعاء مكتبة Tailwind CSS للتنسيق السريع والمرن -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- استدعاء خط Cairo العربي من Google Fonts لضمان وضوح وأناقة النص -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- تهيئة Tailwind لاستخدام خط Cairo كخط افتراضي -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<!-- 
+  تطبيق خلفية بيضاء نقية (#FFFFFF)، ملء كامل ارتفاع الشاشة (min-h-screen)، 
+  وتوسيط المحتوى أفقياً وعمودياً باستخدام Flexbox بدون أي هوامش خارجية أو شريط تمرير 
+-->
+<body class="bg-[#FFFFFF] text-[#000000] min-h-screen w-full m-0 p-4 flex items-center justify-center overflow-hidden select-none">
+
+    <!-- العنصر الرئيسي الذي يحتوي على الجملة المطلوبة في منتصف الشاشة تماماً -->
+    <main class="text-center">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-normal leading-relaxed text-[#000000]">
+            محب وهيب فهيم
+        </h1>
+    </main>
+
+</body>
+</html>
